@@ -315,7 +315,7 @@ body {
   inset-inline-start: var(--space-2);
   inset-block-start: var(--space-1);
   /* Its own height, because the text takes two lines in some languages. */
-  transform: translateY(calc(-100% - var(--space-1)));
+  transform: translateY(calc(-100% - var(--space-1) - 2px));
   z-index: 50;
   padding: var(--space-1) var(--space-2);
   border-radius: var(--radius-md);

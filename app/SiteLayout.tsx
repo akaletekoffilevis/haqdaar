@@ -222,6 +222,12 @@ export default function SiteLayout({
       suppressHydrationWarning
     >
       <head>
+        {process.env.NODE_ENV === "production" && (
+          <meta
+            httpEquiv="Content-Security-Policy"
+            content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'"
+          />
+        )}
         {/*
           Applies the stored theme before first paint. Without it the page renders in the
           system theme and then snaps to the chosen one — a white flash for a dark-mode

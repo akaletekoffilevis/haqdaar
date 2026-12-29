@@ -6,9 +6,9 @@ import type { MessageKey } from "./keys";
 const messages: Record<MessageKey, string> = {
   "app.tagline": "চৰকাৰৰ পৰা আপুনি কি সহায় পাব পাৰে, সেয়া জানি লওক।",
   "q.age.label": "আপোনাৰ বয়স কিমান?",
-  "q.age.example": "উদাহৰণস্বৰূপে: ৬৭",
+  "q.age.example": "উদাহৰণস্বৰূপে: 67",
   "q.income.label": "আপোনাৰ ঘৰত মাহে প্ৰায় কিমান টকা আয় হয়?",
-  "q.income.example": "আপোনাৰ সৈতে থকা সকলোকে গণনা কৰক। উদাহৰণস্বৰূপে: ২০০০ টকা",
+  "q.income.example": "আপোনাৰ সৈতে থকা সকলোকে গণনা কৰক। উদাহৰণস্বৰূপে: 2000 টকা",
   "q.land.label": "আপোনাৰ কিমান খেতিৰ মাটি আছে, একৰত?",
   "q.land.example": "1 হেক্টৰ প্ৰায় 2.47 একৰ। মাটি নাথাকিলে 0 লিখক। যেনে: 2",
   "q.land.unit": "একৰ",

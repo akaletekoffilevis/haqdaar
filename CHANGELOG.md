@@ -11,6 +11,7 @@ What changed in Haqdaar, newest first. The format follows [Keep a Changelog](htt
 - The farmland question says how to change hectares into acres ([#128], nourddinak).
 - Helpline numbers can be tapped to call them ([#135], staywithduong).
 - A "Start again" link on the results page ([#170], sarthakshetty94).
+- The printed results show the address of the site ([#169], 9jaDevo).
 - A link on every page for reporting a mistake ([#130], nourddinak).
 - Each source link shows the name of the website it leads to ([#148], sarthakshetty94).
 - The scheme names on the home page are also in Hindi ([#80], nourddinak).
@@ -24,6 +25,7 @@ What changed in Haqdaar, newest first. The format follows [Keep a Changelog](htt
 
 - Everything runs in the browser, so answers never leave the device. The site is plain files with no server ([#25], sattiku), at [sattiku.github.io/haqdaar](https://sattiku.github.io/haqdaar/) ([#26], sattiku).
 - The questions can be used sooner on a slow phone ([#19], waazy-w), and the home page is a much smaller download ([#134], nourddinak).
+- The title of the home page says what the site does ([#207], wrvnnull).
 - A number that a question does not accept gets a message that says which numbers it does accept ([#127], nourddinak).
 - When the app cannot tell if a rule is met, the PM-SYM and PM-KISAN cards say what to check ([#132], nourddinak).
 - The README says that Haqdaar is not affiliated with Haqdarshak ([#21], waazy-w).
@@ -52,6 +54,7 @@ What changed in Haqdaar, newest first. The format follows [Keep a Changelog](htt
 - Each question stays visible and focused on Next and Back ([#50], Orange-Kirk).
 - Scrolling with a mouse wheel no longer changes a typed number ([#51], Pyara-Singh).
 - Text that is not a number gets a message ([#88], staywithduong).
+- The examples in the Bengali, Odia and Assamese questions use the digits 0 to 9, as the other languages do ([#211], akaletekoffilevis).
 - The message for failed results appears only once ([#54], YousufJumani).
 - The results open at the top of the page ([#110], nourddinak).
 - The first question is visible when the phone is held sideways ([#124], nourddinak).
@@ -73,12 +76,15 @@ What changed in Haqdaar, newest first. The format follows [Keep a Changelog](htt
 - Results print black on white in dark mode ([#48], aaryankasaudhan91-dev), and most cards fit on one sheet ([#55], Pybsama).
 - The date a source was checked can be read when the browser has no month names in that language ([#70], Pybsama).
 - Icons have the right size ([#24], 25mohit), the browser bar has the colour of the page ([#23], prajyotdev530), and the names in the language tiles are centred ([#115], nourddinak).
+- The thin green line at the top of the page is gone ([#192], akaletekoffilevis).
+- The scroll bars are dark in dark mode ([#209], akaletekoffilevis).
 
 ### For contributors
 
 - New tests for the limits in the rules ([#99], nourddinak), for amounts and dates ([#100], nourddinak), for wrong results ([#114], nourddinak), for helpline links ([#133], nourddinak) and for the written numbers of schemes and languages ([#167], arry043).
 - The tests of the rules package run on Windows ([#97], staywithduong), and the tests pass when the site's folder is set ([#150], sattiku).
 - Gaps in the contributor instructions are filled ([#107], nourddinak), and three outdated notes are corrected ([#172], sapeya-dev).
+- The README of the rules package explains `cannotTell`, the text to show when the answers are not enough to judge a rule ([#210], sapeya-dev).
 - Three messages that the app never showed are removed from the language files ([#106], nourddinak).
 
 ## [0.1.0] - 2026-12-26
@@ -168,5 +174,11 @@ The [release notes](https://github.com/sattiku/haqdaar/releases/tag/v0.1.0) also
 [#166]: https://github.com/sattiku/haqdaar/pull/166
 [#167]: https://github.com/sattiku/haqdaar/pull/167
 [#168]: https://github.com/sattiku/haqdaar/pull/168
+[#169]: https://github.com/sattiku/haqdaar/pull/169
 [#170]: https://github.com/sattiku/haqdaar/pull/170
 [#172]: https://github.com/sattiku/haqdaar/pull/172
+[#192]: https://github.com/sattiku/haqdaar/pull/192
+[#207]: https://github.com/sattiku/haqdaar/pull/207
+[#209]: https://github.com/sattiku/haqdaar/pull/209
+[#210]: https://github.com/sattiku/haqdaar/pull/210
+[#211]: https://github.com/sattiku/haqdaar/pull/211
